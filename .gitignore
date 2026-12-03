@@ -1,0 +1,30 @@
+# Model weights and exported model artifacts
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.pt
+*.pth
+*.onnx
+*.ckpt
+saved_model/
+
+# Datasets and generated media
+Dataset/
+train/
+test/
+Captured_images/
+recording/
+icml_face_data.csv
+train.csv
+test.csv
+
+# Generated feature files
+speech_features.json
+audio_features.json
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/*.h5
